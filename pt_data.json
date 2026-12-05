@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T14:24:19.797Z",
+  "updated_at": "2026-12-05T14:26:43.079Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 2,
@@ -27,6 +27,11 @@
       "deaths": []
     },
     "King Flipz": {
+      "level": 2,
+      "vocation": "None",
+      "deaths": []
+    },
+    "Otaldo Ganjo": {
       "level": 2,
       "vocation": "None",
       "deaths": []
