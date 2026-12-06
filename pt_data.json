@@ -1,4 +1,40 @@
 {
-  "updated_at": "2026-12-06T11:26:42.305Z",
-  "characters": {}
+  "updated_at": "2026-12-06T12:26:42.306Z",
+  "characters": {
+    "Costelinha Vintek": {
+      "level": 2,
+      "vocation": "None",
+      "deaths": []
+    },
+    "Instancia Eh Vida": {
+      "level": 2,
+      "vocation": "None",
+      "deaths": []
+    },
+    "Thi Has Ganjo": {
+      "level": 2,
+      "vocation": "None",
+      "deaths": []
+    },
+    "Flipz No Sio": {
+      "level": 2,
+      "vocation": "None",
+      "deaths": []
+    },
+    "Flipzera": {
+      "level": 2,
+      "vocation": "None",
+      "deaths": []
+    },
+    "King Flipz": {
+      "level": 2,
+      "vocation": "None",
+      "deaths": []
+    },
+    "Otaldo Ganjo": {
+      "level": 2,
+      "vocation": "None",
+      "deaths": []
+    }
+  }
 }
