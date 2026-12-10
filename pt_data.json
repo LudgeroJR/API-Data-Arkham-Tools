@@ -1,4 +1,50 @@
 {
-  "updated_at": "2026-12-10T22:50:54.978Z",
-  "characters": {}
+  "updated_at": "2026-12-10T23:50:54.979Z",
+  "characters": {
+    "Costelinha Vintek": {
+      "level": 39,
+      "vocation": "Knight",
+      "deaths": []
+    },
+    "Instancia Eh Vida": {
+      "level": 2,
+      "vocation": "None",
+      "deaths": []
+    },
+    "Thi Has Ganjo": {
+      "level": 2,
+      "vocation": "None",
+      "deaths": []
+    },
+    "Flipz No Sio": {
+      "level": 8,
+      "vocation": "Monk",
+      "deaths": []
+    },
+    "Flipzera": {
+      "level": 2,
+      "vocation": "None",
+      "deaths": []
+    },
+    "King Flipz": {
+      "level": 52,
+      "vocation": "Elder Druid",
+      "deaths": []
+    },
+    "Otaldo Ganjo": {
+      "level": 48,
+      "vocation": "Exalted Monk",
+      "deaths": []
+    },
+    "Dilma Semset": {
+      "level": 91,
+      "vocation": "Sorcerer",
+      "deaths": []
+    },
+    "Lud Ksgero": {
+      "level": 2,
+      "vocation": "None",
+      "deaths": []
+    }
+  }
 }
