@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T07:50:54.984Z",
+  "updated_at": "2026-12-11T08:48:48.944Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 102,
@@ -16,14 +16,9 @@
       "vocation": "None",
       "deaths": []
     },
-    "Flipz No Sio": {
+    "Monge Flipz": {
       "level": 69,
       "vocation": "Exalted Monk",
-      "deaths": []
-    },
-    "Flipzera": {
-      "level": 2,
-      "vocation": "None",
       "deaths": []
     },
     "King Flipz": {
@@ -50,9 +45,15 @@
       ]
     },
     "Dilma Semset": {
-      "level": 157,
+      "level": 159,
       "vocation": "Master Sorcerer",
       "deaths": [
+        {
+          "time": "2026-12-11T08:11:44.000Z",
+          "level": 159,
+          "killed_by": "minotaur hunter",
+          "reason": "Died at Level 159 by minotaur hunter"
+        },
         {
           "time": "2026-12-11T07:45:33.000Z",
           "level": 157,
@@ -76,6 +77,11 @@
     "Lud Ksgero": {
       "level": 8,
       "vocation": "Sorcerer",
+      "deaths": []
+    },
+    "Tiro Mascado": {
+      "level": 63,
+      "vocation": "Royal Paladin",
       "deaths": []
     }
   }
