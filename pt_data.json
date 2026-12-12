@@ -1,6 +1,11 @@
 {
-  "updated_at": "2026-12-12T21:33:38.541Z",
+  "updated_at": "2026-12-12T21:38:47.025Z",
   "characters": {
+    "Costelinha Vintek": {
+      "level": 225,
+      "vocation": "Elite Knight",
+      "deaths": []
+    },
     "Instancia Eh Vida": {
       "level": 146,
       "vocation": "Elite Knight",
@@ -29,9 +34,15 @@
       "deaths": []
     },
     "Otaldo Ganjo": {
-      "level": 225,
+      "level": 224,
       "vocation": "Exalted Monk",
       "deaths": [
+        {
+          "time": "2026-12-12T21:35:28.000Z",
+          "level": 225,
+          "killed_by": "eye of the seven",
+          "reason": "Died at Level 225 by eye of the seven"
+        },
         {
           "time": "2026-12-11T01:21:31.000Z",
           "level": 75,
