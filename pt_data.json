@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T13:01:14.917Z",
+  "updated_at": "2026-12-13T13:07:48.667Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 233,
@@ -115,6 +115,11 @@
           "reason": "Died at Level 99 by rift scythe"
         }
       ]
+    },
+    "Pescador Thegringo": {
+      "level": 20,
+      "vocation": "Monk",
+      "deaths": []
     }
   }
 }
