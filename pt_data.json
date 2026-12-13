@@ -1,15 +1,31 @@
 {
-  "updated_at": "2026-12-13T12:38:46.260Z",
+  "updated_at": "2026-12-13T13:01:14.917Z",
   "characters": {
+    "Costelinha Vintek": {
+      "level": 233,
+      "vocation": "Elite Knight",
+      "deaths": []
+    },
+    "Instancia Eh Vida": {
+      "level": 203,
+      "vocation": "Elite Knight",
+      "deaths": []
+    },
     "Thi Has Ganjo": {
       "level": 8,
       "vocation": "Knight",
       "deaths": []
     },
     "Monge Flipz": {
-      "level": 187,
+      "level": 189,
       "vocation": "Exalted Monk",
       "deaths": [
+        {
+          "time": "2026-12-13T12:49:22.000Z",
+          "level": 188,
+          "killed_by": "werehyaena shaman",
+          "reason": "Died at Level 188 by werehyaena shaman"
+        },
         {
           "time": "2026-12-12T11:40:19.000Z",
           "level": 110,
@@ -78,7 +94,7 @@
       ]
     },
     "Lud Ksgero": {
-      "level": 28,
+      "level": 38,
       "vocation": "Sorcerer",
       "deaths": []
     },
