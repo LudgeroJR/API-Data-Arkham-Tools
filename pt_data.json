@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-14T11:07:47.901Z",
+  "updated_at": "2026-12-14T11:35:30.140Z",
   "characters": {
     "Costelinha Vintek": {
-      "level": 242,
+      "level": 246,
       "vocation": "Elite Knight",
       "deaths": []
     },
@@ -16,29 +16,10 @@
       "vocation": "Knight",
       "deaths": []
     },
-    "Monge Flipz": {
-      "level": 204,
-      "vocation": "Exalted Monk",
-      "deaths": [
-        {
-          "time": "2026-12-13T13:44:48.000Z",
-          "level": 198,
-          "killed_by": "exotic cave spider",
-          "reason": "Died at Level 198 by exotic cave spider"
-        },
-        {
-          "time": "2026-12-13T12:49:22.000Z",
-          "level": 188,
-          "killed_by": "werehyaena shaman",
-          "reason": "Died at Level 188 by werehyaena shaman"
-        },
-        {
-          "time": "2026-12-12T11:40:19.000Z",
-          "level": 110,
-          "killed_by": "devourer",
-          "reason": "Died at Level 110 by devourer"
-        }
-      ]
+    "Flipzera": {
+      "level": 96,
+      "vocation": "Elder Druid",
+      "deaths": []
     },
     "King Flipz": {
       "level": 260,
