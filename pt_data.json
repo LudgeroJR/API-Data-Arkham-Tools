@@ -1,4 +1,149 @@
 {
-  "updated_at": "2026-12-17T05:05:29.384Z",
-  "characters": {}
+  "updated_at": "2026-12-17T05:35:29.384Z",
+  "characters": {
+    "Costelinha Vintek": {
+      "level": 288,
+      "vocation": "Elite Knight",
+      "deaths": []
+    },
+    "Instancia Eh Vida": {
+      "level": 300,
+      "vocation": "Elite Knight",
+      "deaths": []
+    },
+    "Thi Has Ganjo": {
+      "level": 8,
+      "vocation": "Knight",
+      "deaths": []
+    },
+    "Flipzera": {
+      "level": 207,
+      "vocation": "Elder Druid",
+      "deaths": []
+    },
+    "King Flipz": {
+      "level": 331,
+      "vocation": "Elder Druid",
+      "deaths": []
+    },
+    "Otaldo Ganjo": {
+      "level": 318,
+      "vocation": "Exalted Monk",
+      "deaths": [
+        {
+          "time": "2026-12-15T17:23:07.000Z",
+          "level": 296,
+          "killed_by": "priestess of the wild sun",
+          "reason": "Died at Level 296 by priestess of the wild sun"
+        },
+        {
+          "time": "2026-12-15T02:47:22.000Z",
+          "level": 291,
+          "killed_by": "outburst",
+          "reason": "Died at Level 291 by outburst"
+        },
+        {
+          "time": "2026-12-14T02:37:18.000Z",
+          "level": 261,
+          "killed_by": "insane siren",
+          "reason": "Died at Level 261 by insane siren"
+        },
+        {
+          "time": "2026-12-12T21:35:28.000Z",
+          "level": 225,
+          "killed_by": "eye of the seven",
+          "reason": "Died at Level 225 by eye of the seven"
+        },
+        {
+          "time": "2026-12-11T01:21:31.000Z",
+          "level": 75,
+          "killed_by": "stonerefiner",
+          "reason": "Died at Level 75 by stonerefiner"
+        },
+        {
+          "time": "2026-12-11T00:51:27.000Z",
+          "level": 54,
+          "killed_by": "stonerefiner",
+          "reason": "Died at Level 54 by stonerefiner"
+        }
+      ]
+    },
+    "Dilma Semset": {
+      "level": 315,
+      "vocation": "Master Sorcerer",
+      "deaths": [
+        {
+          "time": "2026-12-11T08:11:44.000Z",
+          "level": 159,
+          "killed_by": "minotaur hunter",
+          "reason": "Died at Level 159 by minotaur hunter"
+        },
+        {
+          "time": "2026-12-11T07:45:33.000Z",
+          "level": 157,
+          "killed_by": "glooth golem",
+          "reason": "Died at Level 157 by glooth golem"
+        },
+        {
+          "time": "2026-12-11T01:18:30.000Z",
+          "level": 136,
+          "killed_by": "war golem",
+          "reason": "Died at Level 136 by war golem"
+        },
+        {
+          "time": "2026-12-11T01:10:59.000Z",
+          "level": 136,
+          "killed_by": "elder wyrm",
+          "reason": "Died at Level 136 by elder wyrm"
+        }
+      ]
+    },
+    "Lud Ksgero": {
+      "level": 38,
+      "vocation": "Sorcerer",
+      "deaths": []
+    },
+    "Tiro Mascado": {
+      "level": 278,
+      "vocation": "Royal Paladin",
+      "deaths": [
+        {
+          "time": "2026-12-15T02:35:49.000Z",
+          "level": 278,
+          "killed_by": "eradicator",
+          "reason": "Died at Level 278 by eradicator"
+        },
+        {
+          "time": "2026-12-14T02:37:23.000Z",
+          "level": 273,
+          "killed_by": "crazed summer vanguard",
+          "reason": "Died at Level 273 by crazed summer vanguard"
+        },
+        {
+          "time": "2026-12-13T00:04:51.000Z",
+          "level": 222,
+          "killed_by": "orshabaal",
+          "reason": "Died at Level 222 by orshabaal"
+        },
+        {
+          "time": "2026-12-12T00:14:24.000Z",
+          "level": 99,
+          "killed_by": "rift scythe",
+          "reason": "Died at Level 99 by rift scythe"
+        }
+      ]
+    },
+    "Pescador Thegringo": {
+      "level": 113,
+      "vocation": "Exalted Monk",
+      "deaths": [
+        {
+          "time": "2026-12-13T18:32:15.000Z",
+          "level": 76,
+          "killed_by": "stonerefiner",
+          "reason": "Died at Level 76 by stonerefiner"
+        }
+      ]
+    }
+  }
 }
