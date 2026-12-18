@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:28:07.073Z",
+  "updated_at": "2026-12-18T14:26:20.986Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 312,
@@ -16,11 +16,11 @@
       "experience": "499349893"
     },
     "Instancia Eh Vida": {
-      "level": 303,
+      "level": 308,
       "vocation": "Elite Knight",
       "deaths": [],
       "isOnline": true,
-      "experience": "457921379"
+      "experience": "480305761"
     },
     "Flipzera": {
       "level": 207,
@@ -77,7 +77,7 @@
           "reason": "Died at Level 54 by stonerefiner"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "585466521"
     },
     "Dilma Fullset": {
