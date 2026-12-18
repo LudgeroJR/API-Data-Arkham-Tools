@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:45:10.452Z",
+  "updated_at": "2026-12-18T17:54:35.327Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 312,
@@ -78,7 +78,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "615135180"
+      "experience": "615150157"
     },
     "Dilma Fullset": {
       "level": 323,
@@ -169,7 +169,7 @@
         }
       ],
       "isOnline": false,
-      "experience": "43338560"
+      "experience": null
     }
   }
 }
