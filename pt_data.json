@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:13:24.542Z",
+  "updated_at": "2026-12-18T21:22:49.109Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 312,
@@ -30,11 +30,18 @@
       "experience": "145571077"
     },
     "King Flipz": {
-      "level": 342,
+      "level": 343,
       "vocation": "Elder Druid",
-      "deaths": [],
-      "isOnline": false,
-      "experience": "660834622"
+      "deaths": [
+        {
+          "time": "2026-12-18T21:03:00.000Z",
+          "level": 343,
+          "killed_by": "burster spectre",
+          "reason": "Died at Level 343 by burster spectre"
+        }
+      ],
+      "isOnline": true,
+      "experience": "665609994"
     },
     "Otaldo Ganjo": {
       "level": 334,
@@ -126,7 +133,7 @@
       "experience": null
     },
     "Tiro Mascado": {
-      "level": 307,
+      "level": 311,
       "vocation": "Royal Paladin",
       "deaths": [
         {
@@ -155,7 +162,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "471308220"
+      "experience": "492174294"
     },
     "Pescador Thegringo": {
       "level": 139,
