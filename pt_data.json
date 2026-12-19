@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:23:54.206Z",
+  "updated_at": "2026-12-19T18:53:18.367Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 337,
@@ -18,9 +18,16 @@
     "Instancia Eh Vida": {
       "level": 326,
       "vocation": "Elite Knight",
-      "deaths": [],
+      "deaths": [
+        {
+          "time": "2026-12-19T18:37:04.000Z",
+          "level": 327,
+          "killed_by": "scarlett etzel",
+          "reason": "Died at Level 327 by scarlett etzel"
+        }
+      ],
       "isOnline": true,
-      "experience": "570068627"
+      "experience": "566739996"
     },
     "Flipzera": {
       "level": 271,
@@ -47,10 +54,10 @@
         }
       ],
       "isOnline": true,
-      "experience": "800373885"
+      "experience": "808737861"
     },
     "Otaldo Ganjo": {
-      "level": 335,
+      "level": 336,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -91,10 +98,10 @@
         }
       ],
       "isOnline": true,
-      "experience": "619369422"
+      "experience": "622310885"
     },
     "Dilma Fullset": {
-      "level": 357,
+      "level": 358,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -129,7 +136,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "747597026"
+      "experience": "753396729"
     },
     "Lud Ksgero": {
       "level": 38,
@@ -168,7 +175,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "524373100"
+      "experience": "529226083"
     },
     "Pescador Thegringo": {
       "level": 139,
