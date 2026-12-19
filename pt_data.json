@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:20:20.147Z",
+  "updated_at": "2026-12-19T21:49:44.595Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 337,
@@ -37,9 +37,15 @@
       "experience": "327716158"
     },
     "King Flipz": {
-      "level": 376,
+      "level": 378,
       "vocation": "Elder Druid",
       "deaths": [
+        {
+          "time": "2026-12-19T21:34:34.000Z",
+          "level": 377,
+          "killed_by": "dawnfire asura",
+          "reason": "Died at Level 377 by dawnfire asura"
+        },
         {
           "time": "2026-12-18T22:40:41.000Z",
           "level": 346,
@@ -54,7 +60,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "875296532"
+      "experience": "882623349"
     },
     "Otaldo Ganjo": {
       "level": 336,
