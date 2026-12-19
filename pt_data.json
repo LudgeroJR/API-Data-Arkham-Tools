@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:17:57.865Z",
+  "updated_at": "2026-12-19T23:47:22.224Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 337,
@@ -26,7 +26,7 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "568351178"
     },
     "Flipzera": {
@@ -60,7 +60,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "899160955"
+      "experience": "899998043"
     },
     "Otaldo Ganjo": {
       "level": 336,
@@ -141,14 +141,14 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "770820557"
     },
     "Lud Ksgero": {
       "level": 38,
       "vocation": "Sorcerer",
       "deaths": [],
-      "isOnline": false,
+      "isOnline": true,
       "experience": null
     },
     "Tiro Mascado": {
