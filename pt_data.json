@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:44:06.351Z",
+  "updated_at": "2026-12-19T02:13:31.916Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 337,
@@ -13,7 +13,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "628684793"
+      "experience": "631352223"
     },
     "Instancia Eh Vida": {
       "level": 308,
@@ -47,7 +47,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "789558883"
+      "experience": "794817778"
     },
     "Otaldo Ganjo": {
       "level": 334,
@@ -129,13 +129,13 @@
         }
       ],
       "isOnline": false,
-      "experience": "744848911"
+      "experience": "746367915"
     },
     "Lud Ksgero": {
       "level": 38,
       "vocation": "Sorcerer",
       "deaths": [],
-      "isOnline": true,
+      "isOnline": false,
       "experience": null
     },
     "Tiro Mascado": {
