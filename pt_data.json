@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:22:42.800Z",
+  "updated_at": "2026-12-19T19:52:07.023Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 337,
@@ -37,7 +37,7 @@
       "experience": "327716158"
     },
     "King Flipz": {
-      "level": 367,
+      "level": 369,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -54,7 +54,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "812591714"
+      "experience": "815569798"
     },
     "Otaldo Ganjo": {
       "level": 336,
@@ -98,7 +98,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "625378510"
+      "experience": "625393365"
     },
     "Dilma Fullset": {
       "level": 358,
@@ -136,7 +136,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "756171231"
+      "experience": "756249721"
     },
     "Lud Ksgero": {
       "level": 38,
@@ -146,7 +146,7 @@
       "experience": null
     },
     "Tiro Mascado": {
-      "level": 319,
+      "level": 320,
       "vocation": "Royal Paladin",
       "deaths": [
         {
@@ -175,7 +175,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "532223159"
+      "experience": "532226335"
     },
     "Pescador Thegringo": {
       "level": 139,
