@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T11:03:42.206Z",
+  "updated_at": "2026-12-20T11:33:06.465Z",
   "characters": {
     "Costelinha Vintek": {
-      "level": 343,
+      "level": 344,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -13,7 +13,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "664672894"
+      "experience": "670097050"
     },
     "Instancia Eh Vida": {
       "level": 333,
@@ -141,14 +141,14 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "770820557"
     },
     "Lud Ksgero": {
       "level": 38,
       "vocation": "Sorcerer",
       "deaths": [],
-      "isOnline": true,
+      "isOnline": false,
       "experience": null
     },
     "Tiro Mascado": {
