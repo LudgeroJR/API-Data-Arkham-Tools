@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:01:19.447Z",
+  "updated_at": "2026-12-20T13:30:43.775Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 351,
@@ -12,7 +12,7 @@
           "reason": "Died at Level 308 by hardened usurper archer"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "711501100"
     },
     "Instancia Eh Vida": {
@@ -33,7 +33,7 @@
       "level": 282,
       "vocation": "Elder Druid",
       "deaths": [],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "368892623"
     },
     "King Flipz": {
@@ -103,7 +103,7 @@
           "reason": "Died at Level 54 by stonerefiner"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "658867398"
     },
     "Dilma Fullset": {
@@ -141,7 +141,7 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "781777484"
     },
     "Lud Ksgero": {
@@ -180,7 +180,7 @@
           "reason": "Died at Level 99 by rift scythe"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "538941662"
     },
     "Pescador Thegringo": {
