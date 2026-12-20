@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:44:59.899Z",
+  "updated_at": "2026-12-20T02:14:24.179Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 337,
@@ -26,15 +26,15 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": true,
-      "experience": "606715311"
+      "isOnline": false,
+      "experience": "606839180"
     },
     "Flipzera": {
       "level": 278,
       "vocation": "Elder Druid",
       "deaths": [],
       "isOnline": true,
-      "experience": "351210757"
+      "experience": "351215921"
     },
     "King Flipz": {
       "level": 381,
