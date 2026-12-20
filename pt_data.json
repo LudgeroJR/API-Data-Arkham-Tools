@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:20:06.968Z",
+  "updated_at": "2026-12-20T22:49:31.233Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 368,
@@ -30,7 +30,7 @@
       "experience": "758582646"
     },
     "Flipzera": {
-      "level": 324,
+      "level": 325,
       "vocation": "Elder Druid",
       "deaths": [],
       "isOnline": true,
@@ -60,7 +60,7 @@
         }
       ],
       "isOnline": false,
-      "experience": "1036550618"
+      "experience": "1041313400"
     },
     "Otaldo Ganjo": {
       "level": 370,
