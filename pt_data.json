@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:43:48.604Z",
+  "updated_at": "2026-12-20T03:13:13.128Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 337,
@@ -30,11 +30,11 @@
       "experience": "606839180"
     },
     "Flipzera": {
-      "level": 281,
+      "level": 282,
       "vocation": "Elder Druid",
       "deaths": [],
-      "isOnline": true,
-      "experience": "362143749"
+      "isOnline": false,
+      "experience": "368892623"
     },
     "King Flipz": {
       "level": 381,
@@ -59,11 +59,11 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": false,
-      "experience": "913111358"
+      "isOnline": true,
+      "experience": "913117876"
     },
     "Otaldo Ganjo": {
-      "level": 336,
+      "level": 338,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -148,7 +148,7 @@
       "level": 38,
       "vocation": "Sorcerer",
       "deaths": [],
-      "isOnline": false,
+      "isOnline": true,
       "experience": null
     },
     "Tiro Mascado": {
