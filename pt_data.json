@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:56:39.616Z",
+  "updated_at": "2026-12-20T17:26:03.787Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 368,
@@ -12,8 +12,8 @@
           "reason": "Died at Level 308 by hardened usurper archer"
         }
       ],
-      "isOnline": true,
-      "experience": "818516901"
+      "isOnline": false,
+      "experience": "823467108"
     },
     "Instancia Eh Vida": {
       "level": 333,
@@ -26,18 +26,18 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "606839180"
     },
     "Flipzera": {
       "level": 282,
       "vocation": "Elder Druid",
       "deaths": [],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "368892623"
     },
     "King Flipz": {
-      "level": 397,
+      "level": 398,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -59,8 +59,8 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": true,
-      "experience": "1029854136"
+      "isOnline": false,
+      "experience": "1036550618"
     },
     "Otaldo Ganjo": {
       "level": 364,
@@ -152,7 +152,7 @@
       "experience": null
     },
     "Tiro Mascado": {
-      "level": 321,
+      "level": 322,
       "vocation": "Royal Paladin",
       "deaths": [
         {
@@ -181,7 +181,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "543626621"
+      "experience": "546701396"
     },
     "Pescador Thegringo": {
       "level": 139,
