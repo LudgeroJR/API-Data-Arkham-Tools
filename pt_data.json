@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:51:53.896Z",
+  "updated_at": "2026-12-20T21:21:18.190Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 368,
@@ -27,14 +27,14 @@
         }
       ],
       "isOnline": true,
-      "experience": "740489680"
+      "experience": "740804730"
     },
     "Flipzera": {
-      "level": 319,
+      "level": 320,
       "vocation": "Elder Druid",
       "deaths": [],
       "isOnline": true,
-      "experience": "533129706"
+      "experience": "534631818"
     },
     "King Flipz": {
       "level": 398,
@@ -103,7 +103,7 @@
           "reason": "Died at Level 54 by stonerefiner"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "831012419"
     },
     "Dilma Fullset": {
@@ -145,7 +145,7 @@
       "experience": "863730872"
     },
     "Lud Ksgero": {
-      "level": 156,
+      "level": 168,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -188,10 +188,10 @@
         }
       ],
       "isOnline": true,
-      "experience": "666605300"
+      "experience": "666612923"
     },
     "Pescador Thegringo": {
-      "level": 171,
+      "level": 172,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -201,8 +201,8 @@
           "reason": "Died at Level 76 by stonerefiner"
         }
       ],
-      "isOnline": true,
-      "experience": "75225305"
+      "isOnline": false,
+      "experience": "83116296"
     }
   }
 }
