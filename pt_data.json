@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T15:57:51.148Z",
+  "updated_at": "2026-12-20T16:27:15.387Z",
   "characters": {
     "Costelinha Vintek": {
-      "level": 366,
+      "level": 367,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -13,7 +13,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "805604617"
+      "experience": "811305081"
     },
     "Instancia Eh Vida": {
       "level": 333,
@@ -152,7 +152,7 @@
       "experience": null
     },
     "Tiro Mascado": {
-      "level": 320,
+      "level": 321,
       "vocation": "Royal Paladin",
       "deaths": [
         {
@@ -181,7 +181,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "539862523"
+      "experience": "543622996"
     },
     "Pescador Thegringo": {
       "level": 139,
