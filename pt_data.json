@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T12:02:30.729Z",
+  "updated_at": "2026-12-20T12:31:54.944Z",
   "characters": {
     "Costelinha Vintek": {
-      "level": 347,
+      "level": 350,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -13,7 +13,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "682148545"
+      "experience": "703195025"
     },
     "Instancia Eh Vida": {
       "level": 333,
@@ -142,7 +142,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "775251977"
+      "experience": "780831144"
     },
     "Lud Ksgero": {
       "level": 38,
