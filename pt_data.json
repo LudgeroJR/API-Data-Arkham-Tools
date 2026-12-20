@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T23:18:55.461Z",
+  "updated_at": "2026-12-20T23:48:19.939Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 368,
@@ -33,7 +33,7 @@
       "level": 325,
       "vocation": "Elder Druid",
       "deaths": [],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "566108119"
     },
     "King Flipz": {
@@ -107,7 +107,7 @@
       "experience": "831012419"
     },
     "Dilma Fullset": {
-      "level": 374,
+      "level": 376,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -142,7 +142,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "864326839"
+      "experience": "872337842"
     },
     "Lud Ksgero": {
       "level": 168,
