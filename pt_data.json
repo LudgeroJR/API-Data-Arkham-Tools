@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:21:02.886Z",
+  "updated_at": "2026-12-21T22:50:27.311Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 368,
@@ -16,7 +16,7 @@
       "experience": "823467108"
     },
     "Instancia Eh Vida": {
-      "level": 370,
+      "level": 374,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -27,7 +27,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "834067142"
+      "experience": "858583416"
     },
     "Flipzera": {
       "level": 327,
@@ -110,7 +110,7 @@
           "reason": "Died at Level 54 by stonerefiner"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "862028176"
     },
     "Dilma Fullset": {
@@ -148,11 +148,11 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "954122995"
     },
     "Lud Ksgero": {
-      "level": 217,
+      "level": 223,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -174,8 +174,8 @@
           "reason": "Died at Level 118 by werehyaena"
         }
       ],
-      "isOnline": true,
-      "experience": "163540878"
+      "isOnline": false,
+      "experience": "180968848"
     },
     "Tiro Mascado": {
       "level": 352,
@@ -210,7 +210,7 @@
       "experience": "717810007"
     },
     "Pescador Thegringo": {
-      "level": 217,
+      "level": 222,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -226,8 +226,8 @@
           "reason": "Died at Level 76 by stonerefiner"
         }
       ],
-      "isOnline": true,
-      "experience": "162566569"
+      "isOnline": false,
+      "experience": "179529199"
     }
   }
 }
