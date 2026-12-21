@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T23:48:19.939Z",
+  "updated_at": "2026-12-21T00:17:44.286Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 368,
@@ -32,9 +32,16 @@
     "Flipzera": {
       "level": 325,
       "vocation": "Elder Druid",
-      "deaths": [],
-      "isOnline": false,
-      "experience": "566108119"
+      "deaths": [
+        {
+          "time": "2026-12-21T00:09:12.000Z",
+          "level": 326,
+          "killed_by": "werelion",
+          "reason": "Died at Level 326 by werelion"
+        }
+      ],
+      "isOnline": true,
+      "experience": "563354503"
     },
     "King Flipz": {
       "level": 398,
@@ -107,7 +114,7 @@
       "experience": "831012419"
     },
     "Dilma Fullset": {
-      "level": 376,
+      "level": 378,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -142,7 +149,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "872337842"
+      "experience": "890042945"
     },
     "Lud Ksgero": {
       "level": 168,
