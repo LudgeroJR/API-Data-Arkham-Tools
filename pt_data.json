@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:01:06.324Z",
+  "updated_at": "2026-12-21T14:30:30.464Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 368,
@@ -16,7 +16,7 @@
       "experience": "823467108"
     },
     "Instancia Eh Vida": {
-      "level": 367,
+      "level": 370,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -26,8 +26,8 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": true,
-      "experience": "817067666"
+      "isOnline": false,
+      "experience": "834067142"
     },
     "Flipzera": {
       "level": 327,
@@ -166,7 +166,7 @@
       "experience": null
     },
     "Tiro Mascado": {
-      "level": 351,
+      "level": 352,
       "vocation": "Royal Paladin",
       "deaths": [
         {
@@ -195,10 +195,10 @@
         }
       ],
       "isOnline": true,
-      "experience": "707128961"
+      "experience": "717810007"
     },
     "Pescador Thegringo": {
-      "level": 174,
+      "level": 175,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -209,7 +209,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "86091401"
+      "experience": "87180724"
     }
   }
 }
