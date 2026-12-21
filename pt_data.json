@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:35:15.938Z",
+  "updated_at": "2026-12-21T11:04:40.535Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 368,
@@ -66,7 +66,7 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "1059731767"
     },
     "Otaldo Ganjo": {
@@ -149,7 +149,7 @@
         }
       ],
       "isOnline": false,
-      "experience": "912315301"
+      "experience": "912380545"
     },
     "Lud Ksgero": {
       "level": 168,
