@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:51:38.550Z",
+  "updated_at": "2026-12-21T22:21:02.886Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 368,
@@ -26,7 +26,7 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "834067142"
     },
     "Flipzera": {
@@ -110,7 +110,7 @@
           "reason": "Died at Level 54 by stonerefiner"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "862028176"
     },
     "Dilma Fullset": {
@@ -148,13 +148,19 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "954122995"
     },
     "Lud Ksgero": {
-      "level": 215,
+      "level": 217,
       "vocation": "Master Sorcerer",
       "deaths": [
+        {
+          "time": "2026-12-21T22:04:07.000Z",
+          "level": 215,
+          "killed_by": "arachnophobica",
+          "reason": "Died at Level 215 by arachnophobica"
+        },
         {
           "time": "2026-12-21T18:48:06.000Z",
           "level": 216,
@@ -168,8 +174,8 @@
           "reason": "Died at Level 118 by werehyaena"
         }
       ],
-      "isOnline": false,
-      "experience": "162994051"
+      "isOnline": true,
+      "experience": "163540878"
     },
     "Tiro Mascado": {
       "level": 352,
@@ -204,9 +210,15 @@
       "experience": "717810007"
     },
     "Pescador Thegringo": {
-      "level": 215,
+      "level": 217,
       "vocation": "Exalted Monk",
       "deaths": [
+        {
+          "time": "2026-12-21T22:04:18.000Z",
+          "level": 216,
+          "killed_by": "arachnophobica",
+          "reason": "Died at Level 216 by arachnophobica"
+        },
         {
           "time": "2026-12-13T18:32:15.000Z",
           "level": 76,
@@ -214,8 +226,8 @@
           "reason": "Died at Level 76 by stonerefiner"
         }
       ],
-      "isOnline": false,
-      "experience": "163269401"
+      "isOnline": true,
+      "experience": "162566569"
     }
   }
 }
