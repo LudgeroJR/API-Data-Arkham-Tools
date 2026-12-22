@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:24:20.462Z",
+  "updated_at": "2026-12-22T20:53:45.197Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 381,
@@ -66,7 +66,7 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "1162701396"
     },
     "Otaldo Ganjo": {
@@ -181,7 +181,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "300448441"
+      "experience": "302520554"
     },
     "Tiro Mascado": {
       "level": 374,
@@ -216,7 +216,7 @@
       "experience": "863222131"
     },
     "Pescador Thegringo": {
-      "level": 252,
+      "level": 253,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -233,7 +233,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "263023500"
+      "experience": "264080387"
     }
   }
 }
