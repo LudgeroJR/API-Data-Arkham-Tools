@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:27:53.380Z",
+  "updated_at": "2026-12-22T17:57:17.746Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 381,
@@ -158,7 +158,7 @@
       "experience": "1019879111"
     },
     "Lud Ksgero": {
-      "level": 249,
+      "level": 254,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -181,7 +181,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "249944764"
+      "experience": "261377297"
     },
     "Tiro Mascado": {
       "level": 374,
@@ -216,7 +216,7 @@
       "experience": "863222131"
     },
     "Pescador Thegringo": {
-      "level": 236,
+      "level": 240,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -233,7 +233,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "212111113"
+      "experience": "223038786"
     }
   }
 }
