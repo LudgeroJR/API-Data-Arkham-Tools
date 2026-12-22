@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T12:04:23.630Z",
+  "updated_at": "2026-12-22T12:33:48.277Z",
   "characters": {
     "Costelinha Vintek": {
-      "level": 374,
+      "level": 375,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -13,7 +13,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "861825853"
+      "experience": "863763467"
     },
     "Instancia Eh Vida": {
       "level": 382,
@@ -158,7 +158,7 @@
       "experience": "1019879111"
     },
     "Lud Ksgero": {
-      "level": 223,
+      "level": 225,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -181,7 +181,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "180968848"
+      "experience": "184711863"
     },
     "Tiro Mascado": {
       "level": 371,
