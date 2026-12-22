@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T12:33:48.277Z",
+  "updated_at": "2026-12-22T13:03:12.704Z",
   "characters": {
     "Costelinha Vintek": {
-      "level": 375,
+      "level": 376,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -12,8 +12,8 @@
           "reason": "Died at Level 308 by hardened usurper archer"
         }
       ],
-      "isOnline": true,
-      "experience": "863763467"
+      "isOnline": false,
+      "experience": "873832456"
     },
     "Instancia Eh Vida": {
       "level": 382,
@@ -116,7 +116,7 @@
           "reason": "Died at Level 54 by stonerefiner"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "930807260"
     },
     "Dilma Fullset": {
@@ -158,7 +158,7 @@
       "experience": "1019879111"
     },
     "Lud Ksgero": {
-      "level": 225,
+      "level": 227,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -180,8 +180,8 @@
           "reason": "Died at Level 118 by werehyaena"
         }
       ],
-      "isOnline": true,
-      "experience": "184711863"
+      "isOnline": false,
+      "experience": "192263322"
     },
     "Tiro Mascado": {
       "level": 371,
@@ -212,7 +212,7 @@
           "reason": "Died at Level 99 by rift scythe"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "839091085"
     },
     "Pescador Thegringo": {
