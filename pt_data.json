@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T13:03:12.704Z",
+  "updated_at": "2026-12-22T13:32:37.310Z",
   "characters": {
     "Costelinha Vintek": {
-      "level": 376,
+      "level": 377,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -12,8 +12,8 @@
           "reason": "Died at Level 308 by hardened usurper archer"
         }
       ],
-      "isOnline": false,
-      "experience": "873832456"
+      "isOnline": true,
+      "experience": "876414619"
     },
     "Instancia Eh Vida": {
       "level": 382,
@@ -212,7 +212,7 @@
           "reason": "Died at Level 99 by rift scythe"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "839091085"
     },
     "Pescador Thegringo": {
