@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T22:51:22.436Z",
+  "updated_at": "2026-12-22T23:20:46.742Z",
   "characters": {
     "Costelinha Vintek": {
-      "level": 389,
+      "level": 391,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -13,7 +13,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "967783914"
+      "experience": "986998636"
     },
     "Instancia Eh Vida": {
       "level": 382,
@@ -30,7 +30,7 @@
       "experience": "920552583"
     },
     "Flipzera": {
-      "level": 342,
+      "level": 346,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -41,7 +41,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "653599908"
+      "experience": "678143306"
     },
     "King Flipz": {
       "level": 413,
@@ -158,7 +158,7 @@
       "experience": "1019879111"
     },
     "Lud Ksgero": {
-      "level": 288,
+      "level": 292,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -181,7 +181,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "389331483"
+      "experience": "409059177"
     },
     "Tiro Mascado": {
       "level": 374,
@@ -216,7 +216,7 @@
       "experience": "863222131"
     },
     "Pescador Thegringo": {
-      "level": 283,
+      "level": 287,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -233,7 +233,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "367259448"
+      "experience": "387115154"
     }
   }
 }
