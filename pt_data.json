@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-22T13:32:37.310Z",
+  "updated_at": "2026-12-22T14:02:01.616Z",
   "characters": {
     "Costelinha Vintek": {
-      "level": 377,
+      "level": 379,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -13,7 +13,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "876414619"
+      "experience": "894551930"
     },
     "Instancia Eh Vida": {
       "level": 382,
@@ -180,11 +180,11 @@
           "reason": "Died at Level 118 by werehyaena"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "192263322"
     },
     "Tiro Mascado": {
-      "level": 371,
+      "level": 372,
       "vocation": "Royal Paladin",
       "deaths": [
         {
@@ -213,7 +213,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "839091085"
+      "experience": "845354049"
     },
     "Pescador Thegringo": {
       "level": 222,
