@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:17:28.380Z",
+  "updated_at": "2026-12-22T01:46:52.620Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 368,
@@ -67,7 +67,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1123747215"
+      "experience": "1126994836"
     },
     "Otaldo Ganjo": {
       "level": 383,
@@ -117,7 +117,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "926549883"
+      "experience": "927011883"
     },
     "Dilma Fullset": {
       "level": 396,
@@ -154,7 +154,7 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "1019879111"
     },
     "Lud Ksgero": {
@@ -180,11 +180,11 @@
           "reason": "Died at Level 118 by werehyaena"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "180968848"
     },
     "Tiro Mascado": {
-      "level": 368,
+      "level": 369,
       "vocation": "Royal Paladin",
       "deaths": [
         {
@@ -213,7 +213,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "819274072"
+      "experience": "821965426"
     },
     "Pescador Thegringo": {
       "level": 222,
