@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T00:48:04.375Z",
+  "updated_at": "2026-12-22T01:17:28.380Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 368,
@@ -26,8 +26,8 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": true,
-      "experience": "920225910"
+      "isOnline": false,
+      "experience": "920552583"
     },
     "Flipzera": {
       "level": 327,
@@ -117,7 +117,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "923476025"
+      "experience": "926549883"
     },
     "Dilma Fullset": {
       "level": 396,
@@ -155,7 +155,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1019570379"
+      "experience": "1019879111"
     },
     "Lud Ksgero": {
       "level": 223,
@@ -184,7 +184,7 @@
       "experience": "180968848"
     },
     "Tiro Mascado": {
-      "level": 366,
+      "level": 368,
       "vocation": "Royal Paladin",
       "deaths": [
         {
@@ -213,7 +213,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "803722558"
+      "experience": "819274072"
     },
     "Pescador Thegringo": {
       "level": 222,
