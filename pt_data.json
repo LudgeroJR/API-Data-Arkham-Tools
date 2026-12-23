@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:05:20.718Z",
+  "updated_at": "2026-12-23T12:34:44.868Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 393,
@@ -16,7 +16,7 @@
       "experience": "999927719"
     },
     "Instancia Eh Vida": {
-      "level": 392,
+      "level": 395,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -27,7 +27,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "995521948"
+      "experience": "1014105599"
     },
     "Flipzera": {
       "level": 348,
