@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T04:44:16.284Z",
+  "updated_at": "2026-12-23T05:13:40.520Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 393,
@@ -70,7 +70,7 @@
       "experience": "1273471058"
     },
     "Otaldo Ganjo": {
-      "level": 399,
+      "level": 400,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -123,7 +123,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1043151213"
+      "experience": "1052672931"
     },
     "Dilma Fullset": {
       "level": 396,
