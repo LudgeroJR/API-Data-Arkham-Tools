@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T10:37:07.588Z",
+  "updated_at": "2026-12-23T11:06:31.823Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 393,
@@ -12,7 +12,7 @@
           "reason": "Died at Level 308 by hardened usurper archer"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "999927719"
     },
     "Instancia Eh Vida": {
@@ -26,7 +26,7 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "946600882"
     },
     "Flipzera": {
@@ -40,7 +40,7 @@
           "reason": "Died at Level 326 by werelion"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "690947109"
     },
     "King Flipz": {
@@ -219,7 +219,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "881970046"
+      "experience": "881975370"
     },
     "Pescador Thegringo": {
       "level": 295,
