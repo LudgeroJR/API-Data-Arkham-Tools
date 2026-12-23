@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:34:44.868Z",
+  "updated_at": "2026-12-23T22:39:25.438Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 393,
@@ -16,7 +16,7 @@
       "experience": "999927719"
     },
     "Instancia Eh Vida": {
-      "level": 395,
+      "level": 397,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -26,13 +26,19 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": true,
-      "experience": "1014105599"
+      "isOnline": false,
+      "experience": "1032724790"
     },
     "Flipzera": {
-      "level": 348,
+      "level": 359,
       "vocation": "Elder Druid",
       "deaths": [
+        {
+          "time": "2026-12-23T22:03:08.000Z",
+          "level": 355,
+          "killed_by": "young goanna",
+          "reason": "Died at Level 355 by young goanna"
+        },
         {
           "time": "2026-12-21T00:09:12.000Z",
           "level": 326,
@@ -40,8 +46,8 @@
           "reason": "Died at Level 326 by werelion"
         }
       ],
-      "isOnline": false,
-      "experience": "690947109"
+      "isOnline": true,
+      "experience": "759411281"
     },
     "King Flipz": {
       "level": 426,
@@ -126,7 +132,7 @@
       "experience": "1053757181"
     },
     "Dilma Fullset": {
-      "level": 396,
+      "level": 405,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -160,11 +166,11 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": true,
-      "experience": "1020229819"
+      "isOnline": false,
+      "experience": "1098688426"
     },
     "Lud Ksgero": {
-      "level": 300,
+      "level": 307,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -187,10 +193,10 @@
         }
       ],
       "isOnline": false,
-      "experience": "444212964"
+      "experience": "474547087"
     },
     "Tiro Mascado": {
-      "level": 377,
+      "level": 379,
       "vocation": "Royal Paladin",
       "deaths": [
         {
@@ -218,11 +224,11 @@
           "reason": "Died at Level 99 by rift scythe"
         }
       ],
-      "isOnline": true,
-      "experience": "881975370"
+      "isOnline": false,
+      "experience": "893184636"
     },
     "Pescador Thegringo": {
-      "level": 295,
+      "level": 304,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -239,7 +245,7 @@
         }
       ],
       "isOnline": false,
-      "experience": "422478775"
+      "experience": "462884520"
     }
   }
 }
