@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:19:36.161Z",
+  "updated_at": "2026-12-23T00:49:00.629Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 393,
@@ -26,8 +26,8 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": true,
-      "experience": "945019415"
+      "isOnline": false,
+      "experience": "946600882"
     },
     "Flipzera": {
       "level": 348,
@@ -44,7 +44,7 @@
       "experience": "690947109"
     },
     "King Flipz": {
-      "level": 416,
+      "level": 418,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -67,7 +67,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1181278939"
+      "experience": "1200228616"
     },
     "Otaldo Ganjo": {
       "level": 384,
@@ -154,8 +154,8 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": false,
-      "experience": "1019879111"
+      "isOnline": true,
+      "experience": "1020143707"
     },
     "Lud Ksgero": {
       "level": 300,
@@ -180,8 +180,8 @@
           "reason": "Died at Level 118 by werehyaena"
         }
       ],
-      "isOnline": true,
-      "experience": "442762469"
+      "isOnline": false,
+      "experience": "444212964"
     },
     "Tiro Mascado": {
       "level": 374,
@@ -233,7 +233,7 @@
         }
       ],
       "isOnline": false,
-      "experience": "420028291"
+      "experience": "422478775"
     }
   }
 }
