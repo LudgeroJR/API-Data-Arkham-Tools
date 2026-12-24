@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T17:16:53.806Z",
+  "updated_at": "2026-12-24T17:46:18.242Z",
   "characters": {
     "Costelinha Vintek": {
-      "level": 423,
+      "level": 424,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -13,7 +13,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1252526577"
+      "experience": "1256219431"
     },
     "Instancia Eh Vida": {
       "level": 397,
@@ -30,9 +30,15 @@
       "experience": "1032724790"
     },
     "Flipzera": {
-      "level": 381,
+      "level": 382,
       "vocation": "Elder Druid",
       "deaths": [
+        {
+          "time": "2026-12-24T17:41:11.000Z",
+          "level": 383,
+          "killed_by": "cobra vizier",
+          "reason": "Died at Level 383 by cobra vizier"
+        },
         {
           "time": "2026-12-24T15:08:54.000Z",
           "level": 370,
@@ -53,7 +59,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "911770547"
+      "experience": "921425779"
     },
     "King Flipz": {
       "level": 446,
@@ -85,6 +91,12 @@
       "level": 424,
       "vocation": "Exalted Monk",
       "deaths": [
+        {
+          "time": "2026-12-24T17:41:12.000Z",
+          "level": 425,
+          "killed_by": "cobra scout",
+          "reason": "Died at Level 425 by cobra scout"
+        },
         {
           "time": "2026-12-23T02:03:48.000Z",
           "level": 386,
@@ -135,7 +147,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1253917812"
+      "experience": "1260610719"
     },
     "Dilma Fullset": {
       "level": 421,
