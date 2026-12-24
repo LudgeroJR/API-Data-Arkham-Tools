@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:09:45.787Z",
+  "updated_at": "2026-12-24T23:39:10.020Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 433,
@@ -16,7 +16,7 @@
       "experience": "1335574667"
     },
     "Instancia Eh Vida": {
-      "level": 401,
+      "level": 403,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -26,8 +26,8 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": true,
-      "experience": "1059925670"
+      "isOnline": false,
+      "experience": "1078500500"
     },
     "Flipzera": {
       "level": 389,
