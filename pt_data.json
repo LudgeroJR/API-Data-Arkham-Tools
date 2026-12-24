@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-24T09:26:24.102Z",
+  "updated_at": "2026-12-24T09:55:48.499Z",
   "characters": {
     "Costelinha Vintek": {
-      "level": 407,
+      "level": 408,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -12,7 +12,7 @@
           "reason": "Died at Level 308 by hardened usurper archer"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "1114242679"
     },
     "Instancia Eh Vida": {
