@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:10:57.362Z",
+  "updated_at": "2026-12-24T22:40:21.563Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 433,
@@ -59,7 +59,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "967532896"
+      "experience": "967910581"
     },
     "King Flipz": {
       "level": 454,
@@ -152,7 +152,7 @@
           "reason": "Died at Level 54 by stonerefiner"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "1323029699"
     },
     "Dilma Fullset": {
@@ -280,7 +280,7 @@
           "reason": "Died at Level 76 by stonerefiner"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "462884520"
     }
   }
