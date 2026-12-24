@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:37:04.717Z",
+  "updated_at": "2026-12-24T01:06:29.037Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 403,
@@ -12,7 +12,7 @@
           "reason": "Died at Level 308 by hardened usurper archer"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "1077925235"
     },
     "Instancia Eh Vida": {
@@ -50,7 +50,7 @@
       "experience": "759411281"
     },
     "King Flipz": {
-      "level": 435,
+      "level": 436,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -73,7 +73,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1356302275"
+      "experience": "1363075448"
     },
     "Otaldo Ganjo": {
       "level": 405,
@@ -129,7 +129,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1091645814"
+      "experience": "1092195438"
     },
     "Dilma Fullset": {
       "level": 405,
@@ -167,7 +167,7 @@
         }
       ],
       "isOnline": false,
-      "experience": "1098688426"
+      "experience": "1098888239"
     },
     "Lud Ksgero": {
       "level": 323,
@@ -225,7 +225,7 @@
         }
       ],
       "isOnline": false,
-      "experience": "987304055"
+      "experience": "987365001"
     },
     "Pescador Thegringo": {
       "level": 304,
