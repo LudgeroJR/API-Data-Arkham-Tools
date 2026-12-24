@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:21:38.958Z",
+  "updated_at": "2026-12-24T13:51:03.282Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 417,
@@ -50,7 +50,7 @@
       "experience": "786969952"
     },
     "King Flipz": {
-      "level": 445,
+      "level": 446,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -73,7 +73,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1455390895"
+      "experience": "1462847828"
     },
     "Otaldo Ganjo": {
       "level": 410,
@@ -196,7 +196,7 @@
       "experience": "555877820"
     },
     "Tiro Mascado": {
-      "level": 399,
+      "level": 401,
       "vocation": "Royal Paladin",
       "deaths": [
         {
@@ -225,7 +225,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1041498417"
+      "experience": "1060743373"
     },
     "Pescador Thegringo": {
       "level": 304,
