@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:20:27.772Z",
+  "updated_at": "2026-12-24T14:49:52.025Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 417,
@@ -12,7 +12,7 @@
           "reason": "Died at Level 308 by hardened usurper archer"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "1191504216"
     },
     "Instancia Eh Vida": {
@@ -30,7 +30,7 @@
       "experience": "1032724790"
     },
     "Flipzera": {
-      "level": 363,
+      "level": 367,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -47,7 +47,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "786969952"
+      "experience": "804612099"
     },
     "King Flipz": {
       "level": 446,
@@ -73,10 +73,10 @@
         }
       ],
       "isOnline": false,
-      "experience": "1467374748"
+      "experience": "1468373211"
     },
     "Otaldo Ganjo": {
-      "level": 410,
+      "level": 413,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -129,12 +129,18 @@
         }
       ],
       "isOnline": true,
-      "experience": "1137832764"
+      "experience": "1150362859"
     },
     "Dilma Fullset": {
-      "level": 411,
+      "level": 412,
       "vocation": "Master Sorcerer",
       "deaths": [
+        {
+          "time": "2026-12-24T14:26:17.000Z",
+          "level": 411,
+          "killed_by": "liodile",
+          "reason": "Died at Level 411 by liodile"
+        },
         {
           "time": "2026-12-17T22:38:50.000Z",
           "level": 318,
@@ -167,7 +173,7 @@
         }
       ],
       "isOnline": false,
-      "experience": "1143972378"
+      "experience": "1148411744"
     },
     "Lud Ksgero": {
       "level": 323,
