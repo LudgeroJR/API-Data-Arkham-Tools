@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:12:08.901Z",
+  "updated_at": "2026-12-24T21:41:33.134Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 433,
@@ -12,8 +12,8 @@
           "reason": "Died at Level 308 by hardened usurper archer"
         }
       ],
-      "isOnline": true,
-      "experience": "1334553515"
+      "isOnline": false,
+      "experience": "1335574667"
     },
     "Instancia Eh Vida": {
       "level": 397,
@@ -26,7 +26,7 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "1032724790"
     },
     "Flipzera": {
@@ -58,7 +58,7 @@
           "reason": "Died at Level 326 by werelion"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "953425641"
     },
     "King Flipz": {
@@ -84,8 +84,8 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": true,
-      "experience": "1547093587"
+      "isOnline": false,
+      "experience": "1548331486"
     },
     "Otaldo Ganjo": {
       "level": 431,
@@ -203,7 +203,7 @@
         }
       ],
       "isOnline": false,
-      "experience": "1311165104"
+      "experience": "1312850949"
     },
     "Lud Ksgero": {
       "level": 323,
