@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:15:20.334Z",
+  "updated_at": "2026-12-25T19:44:44.620Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 433,
@@ -12,7 +12,7 @@
           "reason": "Died at Level 308 by hardened usurper archer"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "1335574667"
     },
     "Instancia Eh Vida": {
@@ -26,8 +26,8 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": false,
-      "experience": "1161209316"
+      "isOnline": true,
+      "experience": "1162794205"
     },
     "Flipzera": {
       "level": 389,
