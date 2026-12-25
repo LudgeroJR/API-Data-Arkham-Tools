@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:37:58.573Z",
+  "updated_at": "2026-12-25T01:07:22.800Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 433,
@@ -280,7 +280,7 @@
           "reason": "Died at Level 76 by stonerefiner"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "462884520"
     }
   }
