@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:17:43.211Z",
+  "updated_at": "2026-12-25T17:47:07.422Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 433,
@@ -88,7 +88,7 @@
       "experience": "1633215150"
     },
     "Otaldo Ganjo": {
-      "level": 436,
+      "level": 438,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -153,10 +153,10 @@
         }
       ],
       "isOnline": true,
-      "experience": "1365333085"
+      "experience": "1384284109"
     },
     "Dilma Fullset": {
-      "level": 436,
+      "level": 437,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -203,7 +203,7 @@
         }
       ],
       "isOnline": false,
-      "experience": "1365314065"
+      "experience": "1377153673"
     },
     "Lud Ksgero": {
       "level": 323,
