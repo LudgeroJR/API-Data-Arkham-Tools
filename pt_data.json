@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:10:34.718Z",
+  "updated_at": "2026-12-25T23:39:58.907Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 433,
@@ -62,7 +62,7 @@
       "experience": "967910581"
     },
     "King Flipz": {
-      "level": 463,
+      "level": 464,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -85,7 +85,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1638361702"
+      "experience": "1646719200"
     },
     "Otaldo Ganjo": {
       "level": 438,
