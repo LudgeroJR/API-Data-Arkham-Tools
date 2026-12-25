@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:22:29.587Z",
+  "updated_at": "2026-12-25T13:51:53.916Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 433,
@@ -62,7 +62,7 @@
       "experience": "967910581"
     },
     "King Flipz": {
-      "level": 461,
+      "level": 462,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -85,7 +85,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1614204521"
+      "experience": "1624179168"
     },
     "Otaldo Ganjo": {
       "level": 431,
@@ -156,7 +156,7 @@
       "experience": "1323029699"
     },
     "Dilma Fullset": {
-      "level": 430,
+      "level": 431,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -203,7 +203,7 @@
         }
       ],
       "isOnline": false,
-      "experience": "1315776545"
+      "experience": "1318784610"
     },
     "Lud Ksgero": {
       "level": 323,
@@ -260,7 +260,7 @@
           "reason": "Died at Level 99 by rift scythe"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "1281991158"
     },
     "Pescador Thegringo": {
