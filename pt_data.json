@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:36:47.098Z",
+  "updated_at": "2026-12-25T02:06:11.354Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 433,
@@ -232,7 +232,7 @@
       "experience": "555877820"
     },
     "Tiro Mascado": {
-      "level": 402,
+      "level": 407,
       "vocation": "Royal Paladin",
       "deaths": [
         {
@@ -261,7 +261,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1070566058"
+      "experience": "1108287124"
     },
     "Pescador Thegringo": {
       "level": 304,
