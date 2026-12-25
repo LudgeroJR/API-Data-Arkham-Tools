@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:55:27.760Z",
+  "updated_at": "2026-12-25T11:24:51.935Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 433,
@@ -16,7 +16,7 @@
       "experience": "1335574667"
     },
     "Instancia Eh Vida": {
-      "level": 405,
+      "level": 407,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -27,7 +27,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1086215569"
+      "experience": "1101286257"
     },
     "Flipzera": {
       "level": 389,
@@ -62,7 +62,7 @@
       "experience": "967910581"
     },
     "King Flipz": {
-      "level": 454,
+      "level": 456,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -85,7 +85,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1548331486"
+      "experience": "1557328348"
     },
     "Otaldo Ganjo": {
       "level": 431,
@@ -260,7 +260,7 @@
           "reason": "Died at Level 99 by rift scythe"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "1260652863"
     },
     "Pescador Thegringo": {
