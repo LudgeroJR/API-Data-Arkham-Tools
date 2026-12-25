@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T20:14:08.848Z",
+  "updated_at": "2026-12-25T20:43:33.092Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 433,
@@ -16,7 +16,7 @@
       "experience": "1335574667"
     },
     "Instancia Eh Vida": {
-      "level": 415,
+      "level": 416,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -27,7 +27,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1170793999"
+      "experience": "1180376578"
     },
     "Flipzera": {
       "level": 389,
@@ -156,7 +156,7 @@
       "experience": "1384315094"
     },
     "Dilma Fullset": {
-      "level": 437,
+      "level": 438,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -203,7 +203,7 @@
         }
       ],
       "isOnline": false,
-      "experience": "1381127628"
+      "experience": "1384255306"
     },
     "Lud Ksgero": {
       "level": 323,
