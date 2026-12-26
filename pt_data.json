@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:25:40.409Z",
+  "updated_at": "2026-12-26T11:55:05.167Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 436,
@@ -13,7 +13,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1368139823"
+      "experience": "1368172006"
     },
     "Instancia Eh Vida": {
       "level": 422,
@@ -58,7 +58,7 @@
           "reason": "Died at Level 326 by werelion"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "996133860"
     },
     "King Flipz": {
@@ -84,7 +84,7 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "1664994929"
     },
     "Otaldo Ganjo": {
