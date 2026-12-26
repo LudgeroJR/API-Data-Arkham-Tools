@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T02:07:00.050Z",
+  "updated_at": "2026-12-26T02:36:24.147Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 433,
@@ -30,7 +30,7 @@
       "experience": "1238980910"
     },
     "Flipzera": {
-      "level": 389,
+      "level": 390,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -59,7 +59,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "967910581"
+      "experience": "976073659"
     },
     "King Flipz": {
       "level": 466,
@@ -152,7 +152,7 @@
           "reason": "Died at Level 54 by stonerefiner"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "1384315094"
     },
     "Dilma Fullset": {
