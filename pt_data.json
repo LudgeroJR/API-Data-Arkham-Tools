@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:32:49.617Z",
+  "updated_at": "2026-12-26T06:02:13.759Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 433,
@@ -153,7 +153,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1468591525"
+      "experience": "1487306476"
     },
     "Dilma Fullset": {
       "level": 442,
@@ -232,7 +232,7 @@
       "experience": "555877820"
     },
     "Tiro Mascado": {
-      "level": 437,
+      "level": 438,
       "vocation": "Royal Paladin",
       "deaths": [
         {
@@ -261,7 +261,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1363362633"
+      "experience": "1381815102"
     },
     "Pescador Thegringo": {
       "level": 304,
