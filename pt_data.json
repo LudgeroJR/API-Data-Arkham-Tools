@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:03:25.419Z",
+  "updated_at": "2026-12-26T05:32:49.617Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 433,
@@ -88,7 +88,7 @@
       "experience": "1664994929"
     },
     "Otaldo Ganjo": {
-      "level": 443,
+      "level": 448,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -153,7 +153,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1433780765"
+      "experience": "1468591525"
     },
     "Dilma Fullset": {
       "level": 442,
@@ -232,7 +232,7 @@
       "experience": "555877820"
     },
     "Tiro Mascado": {
-      "level": 432,
+      "level": 437,
       "vocation": "Royal Paladin",
       "deaths": [
         {
@@ -261,7 +261,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1327370480"
+      "experience": "1363362633"
     },
     "Pescador Thegringo": {
       "level": 304,
