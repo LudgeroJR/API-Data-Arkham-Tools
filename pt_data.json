@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:50:19.425Z",
+  "updated_at": "2026-12-26T16:19:43.738Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 448,
@@ -13,7 +13,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1476058892"
+      "experience": "1478744774"
     },
     "Instancia Eh Vida": {
       "level": 422,
@@ -59,7 +59,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1139015283"
+      "experience": "1140859536"
     },
     "King Flipz": {
       "level": 466,
@@ -208,8 +208,8 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": false,
-      "experience": "1517505789"
+      "isOnline": true,
+      "experience": "1520260896"
     },
     "Lud Ksgero": {
       "level": 323,
