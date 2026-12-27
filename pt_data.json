@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T00:39:38.324Z",
+  "updated_at": "2026-12-27T01:09:03.223Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 449,
@@ -30,7 +30,7 @@
       "experience": "1348921055"
     },
     "Flipzera": {
-      "level": 413,
+      "level": 414,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -59,7 +59,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1158787496"
+      "experience": "1168845599"
     },
     "King Flipz": {
       "level": 481,
@@ -267,7 +267,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1383670728"
+      "experience": "1384183457"
     },
     "Pescador Thegringo": {
       "level": 304,
