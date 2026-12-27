@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:19:24.625Z",
+  "updated_at": "2026-12-27T17:48:48.969Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 455,
@@ -12,8 +12,8 @@
           "reason": "Died at Level 308 by hardened usurper archer"
         }
       ],
-      "isOnline": false,
-      "experience": "1549583835"
+      "isOnline": true,
+      "experience": "1553661245"
     },
     "Instancia Eh Vida": {
       "level": 437,
@@ -26,11 +26,11 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": true,
-      "experience": "1372711712"
+      "isOnline": false,
+      "experience": "1372720495"
     },
     "Flipzera": {
-      "level": 419,
+      "level": 420,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -59,7 +59,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1216324253"
+      "experience": "1220732185"
     },
     "King Flipz": {
       "level": 487,
@@ -88,7 +88,7 @@
       "experience": "1902126706"
     },
     "Otaldo Ganjo": {
-      "level": 459,
+      "level": 460,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -152,8 +152,8 @@
           "reason": "Died at Level 54 by stonerefiner"
         }
       ],
-      "isOnline": false,
-      "experience": "1598786426"
+      "isOnline": true,
+      "experience": "1606223606"
     },
     "Dilma Fullset": {
       "level": 461,
@@ -212,7 +212,7 @@
       "experience": "1614401381"
     },
     "Lud Ksgero": {
-      "level": 325,
+      "level": 326,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -235,7 +235,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "562531512"
+      "experience": "575176084"
     },
     "Tiro Mascado": {
       "level": 440,
@@ -286,8 +286,8 @@
           "reason": "Died at Level 76 by stonerefiner"
         }
       ],
-      "isOnline": true,
-      "experience": "465491771"
+      "isOnline": false,
+      "experience": "465499431"
     }
   }
 }
