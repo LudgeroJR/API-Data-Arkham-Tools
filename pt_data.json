@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T23:40:49.749Z",
+  "updated_at": "2026-12-27T00:10:14.067Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 449,
@@ -212,7 +212,7 @@
       "experience": "1556390221"
     },
     "Lud Ksgero": {
-      "level": 323,
+      "level": 324,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -235,7 +235,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "556362649"
+      "experience": "559930480"
     },
     "Tiro Mascado": {
       "level": 438,
