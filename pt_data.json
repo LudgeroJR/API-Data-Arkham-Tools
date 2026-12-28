@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T01:39:17.643Z",
+  "updated_at": "2026-12-28T02:08:42.210Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 463,
@@ -30,7 +30,7 @@
       "experience": "1372720495"
     },
     "Flipzera": {
-      "level": 428,
+      "level": 429,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -58,8 +58,8 @@
           "reason": "Died at Level 326 by werelion"
         }
       ],
-      "isOnline": false,
-      "experience": "1290785511"
+      "isOnline": true,
+      "experience": "1293847185"
     },
     "King Flipz": {
       "level": 490,
@@ -84,7 +84,7 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "1938292426"
     },
     "Otaldo Ganjo": {
