@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:46:09.857Z",
+  "updated_at": "2026-12-28T21:15:34.402Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 463,
@@ -26,7 +26,7 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "1555647363"
     },
     "Flipzera": {
@@ -88,7 +88,7 @@
       "experience": "1938292426"
     },
     "Otaldo Ganjo": {
-      "level": 474,
+      "level": 477,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -153,10 +153,10 @@
         }
       ],
       "isOnline": true,
-      "experience": "1761758767"
+      "experience": "1786186621"
     },
     "Dilma Fullset": {
-      "level": 474,
+      "level": 476,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -209,7 +209,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1757470891"
+      "experience": "1773929508"
     },
     "Lud Ksgero": {
       "level": 350,
