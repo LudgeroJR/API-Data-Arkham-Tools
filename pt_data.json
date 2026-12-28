@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:43:48.430Z",
+  "updated_at": "2026-12-28T23:13:12.851Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 469,
@@ -13,7 +13,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1695870822"
+      "experience": "1703367706"
     },
     "Instancia Eh Vida": {
       "level": 455,
@@ -30,7 +30,7 @@
       "experience": "1555647363"
     },
     "Flipzera": {
-      "level": 430,
+      "level": 431,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -58,8 +58,8 @@
           "reason": "Died at Level 326 by werelion"
         }
       ],
-      "isOnline": false,
-      "experience": "1313844977"
+      "isOnline": true,
+      "experience": "1316194514"
     },
     "King Flipz": {
       "level": 498,
@@ -84,8 +84,8 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": true,
-      "experience": "2036530455"
+      "isOnline": false,
+      "experience": "2044160981"
     },
     "Otaldo Ganjo": {
       "level": 481,
@@ -152,8 +152,8 @@
           "reason": "Died at Level 54 by stonerefiner"
         }
       ],
-      "isOnline": true,
-      "experience": "1839491245"
+      "isOnline": false,
+      "experience": "1842325702"
     },
     "Dilma Fullset": {
       "level": 479,
@@ -209,12 +209,18 @@
         }
       ],
       "isOnline": false,
-      "experience": "1815706987"
+      "experience": "1817148110"
     },
     "Lud Ksgero": {
       "level": 350,
       "vocation": "Master Sorcerer",
       "deaths": [
+        {
+          "time": "2026-12-28T23:03:12.000Z",
+          "level": 350,
+          "killed_by": "true dawnfire asura",
+          "reason": "Died at Level 350 by true dawnfire asura"
+        },
         {
           "time": "2026-12-21T22:04:07.000Z",
           "level": 215,
@@ -235,7 +241,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "704340587"
+      "experience": "702498752"
     },
     "Tiro Mascado": {
       "level": 440,
@@ -270,7 +276,7 @@
       "experience": "1409106130"
     },
     "Pescador Thegringo": {
-      "level": 313,
+      "level": 314,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -286,8 +292,8 @@
           "reason": "Died at Level 76 by stonerefiner"
         }
       ],
-      "isOnline": false,
-      "experience": "502643293"
+      "isOnline": true,
+      "experience": "508386140"
     }
   }
 }
