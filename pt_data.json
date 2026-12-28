@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:55:37.769Z",
+  "updated_at": "2026-12-28T13:25:02.083Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 463,
@@ -27,7 +27,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1511827475"
+      "experience": "1514093080"
     },
     "Flipzera": {
       "level": 430,
@@ -235,7 +235,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "702691483"
+      "experience": "704340587"
     },
     "Tiro Mascado": {
       "level": 440,
@@ -287,7 +287,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "500992889"
+      "experience": "502643293"
     }
   }
 }
