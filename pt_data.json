@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:16:30.766Z",
+  "updated_at": "2026-12-29T22:45:55.093Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 477,
@@ -12,7 +12,7 @@
           "reason": "Died at Level 308 by hardened usurper archer"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "1788340272"
     },
     "Instancia Eh Vida": {
@@ -58,7 +58,7 @@
           "reason": "Died at Level 326 by werelion"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "1410649580"
     },
     "King Flipz": {
@@ -84,7 +84,7 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "2209263667"
     },
     "Otaldo Ganjo": {
@@ -152,8 +152,8 @@
           "reason": "Died at Level 54 by stonerefiner"
         }
       ],
-      "isOnline": false,
-      "experience": "1999579755"
+      "isOnline": true,
+      "experience": "1999581379"
     },
     "Dilma Fullset": {
       "level": 495,
@@ -208,8 +208,8 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": false,
-      "experience": "2008459397"
+      "isOnline": true,
+      "experience": "2008462811"
     },
     "Lud Ksgero": {
       "level": 366,
@@ -240,7 +240,7 @@
           "reason": "Died at Level 118 by werehyaena"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "809349239"
     },
     "Tiro Mascado": {
@@ -292,7 +292,7 @@
           "reason": "Died at Level 76 by stonerefiner"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "627152873"
     }
   }
