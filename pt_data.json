@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T23:42:37.348Z",
+  "updated_at": "2026-12-29T00:12:01.743Z",
   "characters": {
     "Costelinha Vintek": {
-      "level": 472,
+      "level": 473,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -13,7 +13,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1731678722"
+      "experience": "1746871455"
     },
     "Instancia Eh Vida": {
       "level": 455,
@@ -30,7 +30,7 @@
       "experience": "1555647363"
     },
     "Flipzera": {
-      "level": 434,
+      "level": 436,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -58,8 +58,8 @@
           "reason": "Died at Level 326 by werelion"
         }
       ],
-      "isOnline": true,
-      "experience": "1345602411"
+      "isOnline": false,
+      "experience": "1364598437"
     },
     "King Flipz": {
       "level": 498,
@@ -84,7 +84,7 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "2044160981"
     },
     "Otaldo Ganjo": {
@@ -212,7 +212,7 @@
       "experience": "1817148110"
     },
     "Lud Ksgero": {
-      "level": 355,
+      "level": 359,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -241,7 +241,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "736829065"
+      "experience": "760210239"
     },
     "Tiro Mascado": {
       "level": 440,
@@ -276,7 +276,7 @@
       "experience": "1409106130"
     },
     "Pescador Thegringo": {
-      "level": 322,
+      "level": 327,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -293,7 +293,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "548500668"
+      "experience": "572962452"
     }
   }
 }
