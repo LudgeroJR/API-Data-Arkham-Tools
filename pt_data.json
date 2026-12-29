@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:48:17.919Z",
+  "updated_at": "2026-12-29T21:17:42.261Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 477,
@@ -30,7 +30,7 @@
       "experience": "1690185144"
     },
     "Flipzera": {
-      "level": 436,
+      "level": 437,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -58,7 +58,7 @@
           "reason": "Died at Level 326 by werelion"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "1365691517"
     },
     "King Flipz": {
@@ -84,11 +84,11 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": true,
-      "experience": "2204233624"
+      "isOnline": false,
+      "experience": "2209263667"
     },
     "Otaldo Ganjo": {
-      "level": 494,
+      "level": 495,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -152,8 +152,8 @@
           "reason": "Died at Level 54 by stonerefiner"
         }
       ],
-      "isOnline": true,
-      "experience": "1994917467"
+      "isOnline": false,
+      "experience": "1999579755"
     },
     "Dilma Fullset": {
       "level": 495,
@@ -208,11 +208,11 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": true,
-      "experience": "2004976483"
+      "isOnline": false,
+      "experience": "2008459397"
     },
     "Lud Ksgero": {
-      "level": 359,
+      "level": 360,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -240,7 +240,7 @@
           "reason": "Died at Level 118 by werehyaena"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "760425600"
     },
     "Tiro Mascado": {
@@ -276,7 +276,7 @@
       "experience": "1409106130"
     },
     "Pescador Thegringo": {
-      "level": 327,
+      "level": 329,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -292,7 +292,7 @@
           "reason": "Died at Level 76 by stonerefiner"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "574875517"
     }
   }
