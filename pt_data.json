@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T02:41:11.174Z",
+  "updated_at": "2026-12-30T03:10:36.262Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 488,
@@ -152,8 +152,8 @@
           "reason": "Died at Level 75 by stonerefiner"
         }
       ],
-      "isOnline": false,
-      "experience": "2047758496"
+      "isOnline": true,
+      "experience": "2049567000"
     },
     "Dilma Fullset": {
       "level": 500,
