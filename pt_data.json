@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:50:26.526Z",
+  "updated_at": "2026-12-30T20:19:50.787Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 491,
@@ -12,7 +12,7 @@
           "reason": "Died at Level 308 by hardened usurper archer"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "1950447521"
     },
     "Instancia Eh Vida": {
@@ -152,7 +152,7 @@
           "reason": "Died at Level 75 by stonerefiner"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "2072032555"
     },
     "Dilma Fullset": {
@@ -214,7 +214,7 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "2060242222"
     },
     "Lud Ksgero": {
@@ -246,7 +246,7 @@
           "reason": "Died at Level 118 by werehyaena"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "866785199"
     },
     "Tiro Mascado": {
@@ -298,7 +298,7 @@
           "reason": "Died at Level 76 by stonerefiner"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "627152873"
     }
   }
