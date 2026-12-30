@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T10:02:17.725Z",
+  "updated_at": "2026-12-30T10:31:41.959Z",
   "characters": {
     "Costelinha Vintek": {
-      "level": 489,
+      "level": 490,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -13,7 +13,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1927044220"
+      "experience": "1940947184"
     },
     "Instancia Eh Vida": {
       "level": 468,
