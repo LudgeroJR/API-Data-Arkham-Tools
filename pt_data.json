@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:10:36.262Z",
+  "updated_at": "2026-12-30T03:40:00.551Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 488,
@@ -58,7 +58,7 @@
           "reason": "Died at Level 326 by werelion"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "1508438714"
     },
     "King Flipz": {
@@ -84,7 +84,7 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "2235596692"
     },
     "Otaldo Ganjo": {
@@ -153,7 +153,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2049567000"
+      "experience": "2056369968"
     },
     "Dilma Fullset": {
       "level": 500,
