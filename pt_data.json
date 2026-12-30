@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T14:26:57.138Z",
+  "updated_at": "2026-12-30T14:56:21.527Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 491,
@@ -16,7 +16,7 @@
       "experience": "1950447521"
     },
     "Instancia Eh Vida": {
-      "level": 477,
+      "level": 479,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -26,8 +26,8 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": true,
-      "experience": "1787248718"
+      "isOnline": false,
+      "experience": "1810727052"
     },
     "Flipzera": {
       "level": 454,
@@ -85,7 +85,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2243967811"
+      "experience": "2246441417"
     },
     "Otaldo Ganjo": {
       "level": 500,
