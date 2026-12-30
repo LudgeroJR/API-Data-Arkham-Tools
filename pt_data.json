@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T16:53:58.718Z",
+  "updated_at": "2026-12-30T17:23:24.184Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 491,
@@ -85,7 +85,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2298141226"
+      "experience": "2298152561"
     },
     "Otaldo Ganjo": {
       "level": 501,
@@ -152,8 +152,8 @@
           "reason": "Died at Level 75 by stonerefiner"
         }
       ],
-      "isOnline": true,
-      "experience": "2072032379"
+      "isOnline": false,
+      "experience": "2072032555"
     },
     "Dilma Fullset": {
       "level": 500,
@@ -218,7 +218,7 @@
       "experience": "2060242222"
     },
     "Lud Ksgero": {
-      "level": 373,
+      "level": 374,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -247,7 +247,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "857696956"
+      "experience": "860494591"
     },
     "Tiro Mascado": {
       "level": 440,
