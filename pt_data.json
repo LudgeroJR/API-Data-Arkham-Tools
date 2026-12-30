@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:46:52.575Z",
+  "updated_at": "2026-12-30T23:16:16.876Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 502,
@@ -12,8 +12,8 @@
           "reason": "Died at Level 308 by hardened usurper archer"
         }
       ],
-      "isOnline": true,
-      "experience": "2090634231"
+      "isOnline": false,
+      "experience": "2092300480"
     },
     "Instancia Eh Vida": {
       "level": 479,
@@ -26,8 +26,8 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": false,
-      "experience": "1810727052"
+      "isOnline": true,
+      "experience": "1810925052"
     },
     "Flipzera": {
       "level": 454,
@@ -85,7 +85,7 @@
         }
       ],
       "isOnline": false,
-      "experience": "2398313072"
+      "experience": "2399310318"
     },
     "Otaldo Ganjo": {
       "level": 509,
@@ -153,7 +153,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2177317078"
+      "experience": "2182866625"
     },
     "Dilma Fullset": {
       "level": 508,
@@ -215,7 +215,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2167979275"
+      "experience": "2168852408"
     },
     "Lud Ksgero": {
       "level": 375,
