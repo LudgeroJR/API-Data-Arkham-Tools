@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:10:22.985Z",
+  "updated_at": "2026-12-31T13:21:12.863Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 503,
@@ -84,7 +84,7 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "2426490412"
     },
     "Otaldo Ganjo": {
