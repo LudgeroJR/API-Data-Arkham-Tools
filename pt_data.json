@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T00:15:06.082Z",
+  "updated_at": "2026-12-31T00:44:30.289Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 502,
@@ -156,7 +156,7 @@
       "experience": "2186083451"
     },
     "Dilma Fullset": {
-      "level": 508,
+      "level": 509,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -215,7 +215,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2168855732"
+      "experience": "2170417786"
     },
     "Lud Ksgero": {
       "level": 375,
