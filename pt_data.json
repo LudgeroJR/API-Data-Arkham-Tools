@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:01:59.142Z",
+  "updated_at": "2026-12-31T11:31:23.855Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 502,
@@ -85,7 +85,7 @@
         }
       ],
       "isOnline": false,
-      "experience": "2399310318"
+      "experience": "2401266888"
     },
     "Otaldo Ganjo": {
       "level": 510,
@@ -152,7 +152,7 @@
           "reason": "Died at Level 75 by stonerefiner"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "2186083451"
     },
     "Dilma Fullset": {
@@ -298,7 +298,7 @@
           "reason": "Died at Level 76 by stonerefiner"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "627152873"
     }
   }
