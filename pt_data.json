@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:29:31.847Z",
+  "updated_at": "2026-12-31T22:40:16.757Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 509,
@@ -12,8 +12,8 @@
           "reason": "Died at Level 308 by hardened usurper archer"
         }
       ],
-      "isOnline": true,
-      "experience": "2183109108"
+      "isOnline": false,
+      "experience": "2183132693"
     },
     "Instancia Eh Vida": {
       "level": 494,
@@ -32,7 +32,7 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "1985445656"
     },
     "Flipzera": {
@@ -65,7 +65,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1660350233"
+      "experience": "1660368567"
     },
     "King Flipz": {
       "level": 533,
@@ -164,8 +164,8 @@
           "reason": "Died at Level 225 by eye of the seven"
         }
       ],
-      "isOnline": true,
-      "experience": "2267742762"
+      "isOnline": false,
+      "experience": "2267757513"
     },
     "Dilma Fullset": {
       "level": 517,
