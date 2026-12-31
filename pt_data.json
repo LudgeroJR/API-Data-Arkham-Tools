@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:53:28.631Z",
+  "updated_at": "2026-12-31T14:04:13.398Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 503,
@@ -16,9 +16,15 @@
       "experience": "2106312341"
     },
     "Instancia Eh Vida": {
-      "level": 481,
+      "level": 480,
       "vocation": "Elite Knight",
       "deaths": [
+        {
+          "time": "2026-12-31T14:00:40.000Z",
+          "level": 481,
+          "killed_by": "icecold book",
+          "reason": "Died at Level 481 by icecold book"
+        },
         {
           "time": "2026-12-19T18:37:04.000Z",
           "level": 327,
@@ -26,8 +32,8 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": false,
-      "experience": "1834943426"
+      "isOnline": true,
+      "experience": "1835802610"
     },
     "Flipzera": {
       "level": 456,
@@ -58,13 +64,19 @@
           "reason": "Died at Level 326 by werelion"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "1568179173"
     },
     "King Flipz": {
-      "level": 528,
+      "level": 527,
       "vocation": "Elder Druid",
       "deaths": [
+        {
+          "time": "2026-12-31T14:00:11.000Z",
+          "level": 528,
+          "killed_by": "icecold book",
+          "reason": "Died at Level 528 by icecold book"
+        },
         {
           "time": "2026-12-19T21:34:34.000Z",
           "level": 377,
@@ -84,7 +96,7 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "2426490412"
     },
     "Otaldo Ganjo": {
@@ -214,7 +226,7 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "2200325709"
     },
     "Lud Ksgero": {
