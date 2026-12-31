@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:59:36.410Z",
+  "updated_at": "2026-12-31T13:10:22.985Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 503,
@@ -26,8 +26,8 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": true,
-      "experience": "1832891664"
+      "isOnline": false,
+      "experience": "1834943426"
     },
     "Flipzera": {
       "level": 456,
@@ -85,7 +85,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2425455737"
+      "experience": "2426490412"
     },
     "Otaldo Ganjo": {
       "level": 511,
@@ -152,7 +152,7 @@
           "reason": "Died at Level 75 by stonerefiner"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "2203170976"
     },
     "Dilma Fullset": {
@@ -214,8 +214,8 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": true,
-      "experience": "2200121006"
+      "isOnline": false,
+      "experience": "2200325709"
     },
     "Lud Ksgero": {
       "level": 375,
