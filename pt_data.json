@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:14:58.200Z",
+  "updated_at": "2026-12-31T14:25:43.264Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 503,
@@ -16,7 +16,7 @@
       "experience": "2106312341"
     },
     "Instancia Eh Vida": {
-      "level": 480,
+      "level": 481,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -33,7 +33,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1826816630"
+      "experience": "1837590450"
     },
     "Flipzera": {
       "level": 456,
@@ -97,7 +97,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2415665703"
+      "experience": "2424484933"
     },
     "Otaldo Ganjo": {
       "level": 510,
