@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:00:48.023Z",
+  "updated_at": "2026-12-31T12:30:12.236Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 503,
@@ -12,8 +12,8 @@
           "reason": "Died at Level 308 by hardened usurper archer"
         }
       ],
-      "isOnline": true,
-      "experience": "2099217159"
+      "isOnline": false,
+      "experience": "2106312341"
     },
     "Instancia Eh Vida": {
       "level": 479,
@@ -26,11 +26,11 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "1810925052"
     },
     "Flipzera": {
-      "level": 455,
+      "level": 456,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -58,8 +58,8 @@
           "reason": "Died at Level 326 by werelion"
         }
       ],
-      "isOnline": true,
-      "experience": "1546610092"
+      "isOnline": false,
+      "experience": "1568179173"
     },
     "King Flipz": {
       "level": 526,
@@ -84,7 +84,7 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "2401584513"
     },
     "Otaldo Ganjo": {
@@ -152,7 +152,7 @@
           "reason": "Died at Level 75 by stonerefiner"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "2186083451"
     },
     "Dilma Fullset": {
@@ -215,7 +215,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2178321822"
+      "experience": "2181406229"
     },
     "Lud Ksgero": {
       "level": 375,
@@ -282,7 +282,7 @@
       "experience": "1409106130"
     },
     "Pescador Thegringo": {
-      "level": 339,
+      "level": 342,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -298,8 +298,8 @@
           "reason": "Died at Level 76 by stonerefiner"
         }
       ],
-      "isOnline": true,
-      "experience": "642842358"
+      "isOnline": false,
+      "experience": "657311341"
     }
   }
 }
