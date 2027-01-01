@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:04:31.490Z",
+  "updated_at": "2027-01-01T02:15:16.948Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 509,
@@ -226,7 +226,7 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "2277402563"
     },
     "Lud Ksgero": {
