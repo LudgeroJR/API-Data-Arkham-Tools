@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:05:39.177Z",
+  "updated_at": "2027-01-01T19:16:24.018Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 520,
@@ -16,7 +16,7 @@
       "experience": "2321898387"
     },
     "Instancia Eh Vida": {
-      "level": 498,
+      "level": 499,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -100,7 +100,7 @@
       "experience": "2644384931"
     },
     "Otaldo Ganjo": {
-      "level": 523,
+      "level": 524,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -164,8 +164,8 @@
           "reason": "Died at Level 225 by eye of the seven"
         }
       ],
-      "isOnline": true,
-      "experience": "2370442915"
+      "isOnline": false,
+      "experience": "2370631624"
     },
     "Dilma Fullset": {
       "level": 525,
@@ -227,7 +227,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2380903492"
+      "experience": "2384522417"
     },
     "Lud Ksgero": {
       "level": 375,
@@ -310,7 +310,7 @@
           "reason": "Died at Level 76 by stonerefiner"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "657311341"
     }
   }
