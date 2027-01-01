@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:43:10.197Z",
+  "updated_at": "2027-01-01T13:53:55.356Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 512,
@@ -164,7 +164,7 @@
           "reason": "Died at Level 225 by eye of the seven"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "2267813059"
     },
     "Dilma Fullset": {
@@ -226,7 +226,7 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "2277402563"
     },
     "Lud Ksgero": {
@@ -258,7 +258,7 @@
           "reason": "Died at Level 118 by werehyaena"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "866785199"
     },
     "Tiro Mascado": {
