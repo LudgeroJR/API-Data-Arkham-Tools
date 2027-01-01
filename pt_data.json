@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:45:11.321Z",
+  "updated_at": "2027-01-01T23:55:57.092Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 524,
@@ -33,7 +33,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2086375387"
+      "experience": "2091950233"
     },
     "Flipzera": {
       "level": 465,
@@ -68,7 +68,7 @@
       "experience": "1660406056"
     },
     "King Flipz": {
-      "level": 548,
+      "level": 549,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -97,7 +97,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2721843404"
+      "experience": "2726979290"
     },
     "Otaldo Ganjo": {
       "level": 527,
@@ -230,7 +230,7 @@
       "experience": "2437675682"
     },
     "Lud Ksgero": {
-      "level": 379,
+      "level": 381,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -259,7 +259,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "883374309"
+      "experience": "895863763"
     },
     "Tiro Mascado": {
       "level": 440,
@@ -294,7 +294,7 @@
       "experience": "1409106130"
     },
     "Pescador Thegringo": {
-      "level": 345,
+      "level": 347,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -311,7 +311,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "663796833"
+      "experience": "676155558"
     }
   }
 }
