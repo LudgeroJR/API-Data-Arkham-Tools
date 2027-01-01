@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:03:54.328Z",
+  "updated_at": "2027-01-01T21:14:39.703Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 520,
@@ -33,7 +33,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2073574046"
+      "experience": "2078915951"
     },
     "Flipzera": {
       "level": 465,
@@ -310,7 +310,7 @@
           "reason": "Died at Level 76 by stonerefiner"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "657311341"
     }
   }
