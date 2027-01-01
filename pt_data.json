@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:35:08.229Z",
+  "updated_at": "2027-01-01T16:45:53.045Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 520,
@@ -12,7 +12,7 @@
           "reason": "Died at Level 308 by hardened usurper archer"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "2321895327"
     },
     "Instancia Eh Vida": {
@@ -32,7 +32,7 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "1985445656"
     },
     "Flipzera": {
@@ -165,7 +165,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2370429864"
+      "experience": "2370442915"
     },
     "Dilma Fullset": {
       "level": 524,
