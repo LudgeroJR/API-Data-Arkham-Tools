@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:44:08.724Z",
+  "updated_at": "2027-01-01T18:54:54.369Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 520,
@@ -16,7 +16,7 @@
       "experience": "2321898387"
     },
     "Instancia Eh Vida": {
-      "level": 496,
+      "level": 497,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -33,7 +33,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2011256734"
+      "experience": "2031317657"
     },
     "Flipzera": {
       "level": 465,
@@ -226,7 +226,7 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "2379481415"
     },
     "Lud Ksgero": {
@@ -258,7 +258,7 @@
           "reason": "Died at Level 118 by werehyaena"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "866785199"
     },
     "Tiro Mascado": {
