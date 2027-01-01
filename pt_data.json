@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T20:42:23.997Z",
+  "updated_at": "2027-01-01T20:53:09.310Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 520,
@@ -16,7 +16,7 @@
       "experience": "2321898387"
     },
     "Instancia Eh Vida": {
-      "level": 500,
+      "level": 501,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -33,7 +33,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2065694568"
+      "experience": "2070048092"
     },
     "Flipzera": {
       "level": 465,
@@ -259,7 +259,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "866785199"
+      "experience": "866793403"
     },
     "Tiro Mascado": {
       "level": 440,
