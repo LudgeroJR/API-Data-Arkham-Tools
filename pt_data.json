@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:32:25.362Z",
+  "updated_at": "2027-01-01T13:43:10.197Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 512,
@@ -96,7 +96,7 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "2506799092"
     },
     "Otaldo Ganjo": {
@@ -226,7 +226,7 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "2277402563"
     },
     "Lud Ksgero": {
@@ -258,7 +258,7 @@
           "reason": "Died at Level 118 by werehyaena"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "866785199"
     },
     "Tiro Mascado": {
