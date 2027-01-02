@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:17:42.117Z",
+  "updated_at": "2027-01-02T12:28:26.964Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 524,
@@ -33,7 +33,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2114098109"
+      "experience": "2114869633"
     },
     "Flipzera": {
       "level": 467,
@@ -294,7 +294,7 @@
       "experience": "1409106130"
     },
     "Pescador Thegringo": {
-      "level": 357,
+      "level": 358,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -311,7 +311,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "737361705"
+      "experience": "748636400"
     }
   }
 }
