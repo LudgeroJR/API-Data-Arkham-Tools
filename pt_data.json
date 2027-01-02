@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:28:11.938Z",
+  "updated_at": "2027-01-02T00:38:57.281Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 524,
@@ -97,7 +97,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2727852740"
+      "experience": "2727858440"
     },
     "Otaldo Ganjo": {
       "level": 527,
@@ -230,7 +230,7 @@
       "experience": "2437675682"
     },
     "Lud Ksgero": {
-      "level": 384,
+      "level": 385,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -259,7 +259,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "922601207"
+      "experience": "943184411"
     },
     "Tiro Mascado": {
       "level": 440,
@@ -294,7 +294,7 @@
       "experience": "1409106130"
     },
     "Pescador Thegringo": {
-      "level": 351,
+      "level": 353,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -311,7 +311,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "702444364"
+      "experience": "713365636"
     }
   }
 }
