@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T15:09:41.718Z",
+  "updated_at": "2027-01-02T15:20:26.553Z",
   "characters": {
     "Costelinha Vintek": {
-      "level": 530,
+      "level": 531,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -36,7 +36,7 @@
       "experience": "2115596511"
     },
     "Flipzera": {
-      "level": 470,
+      "level": 472,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -230,7 +230,7 @@
       "experience": "2515918469"
     },
     "Lud Ksgero": {
-      "level": 394,
+      "level": 396,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
