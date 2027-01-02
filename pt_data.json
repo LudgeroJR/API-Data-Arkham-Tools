@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T13:00:41.282Z",
+  "updated_at": "2027-01-02T13:11:26.002Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 524,
@@ -32,8 +32,8 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": false,
-      "experience": "2115415803"
+      "isOnline": true,
+      "experience": "2115492912"
     },
     "Flipzera": {
       "level": 467,
@@ -65,7 +65,7 @@
         }
       ],
       "isOnline": false,
-      "experience": "1683731309"
+      "experience": "1685430872"
     },
     "King Flipz": {
       "level": 549,
@@ -96,7 +96,7 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "2740852304"
     },
     "Otaldo Ganjo": {
@@ -164,7 +164,7 @@
           "reason": "Died at Level 225 by eye of the seven"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "2419992601"
     },
     "Dilma Fullset": {
@@ -226,8 +226,8 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": false,
-      "experience": "2443410889"
+      "isOnline": true,
+      "experience": "2443688384"
     },
     "Lud Ksgero": {
       "level": 389,
