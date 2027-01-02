@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:13:12.192Z",
+  "updated_at": "2027-01-02T11:23:57.158Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 524,
@@ -33,7 +33,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2110011113"
+      "experience": "2110340614"
     },
     "Flipzera": {
       "level": 467,
@@ -230,7 +230,7 @@
       "experience": "2437675682"
     },
     "Lud Ksgero": {
-      "level": 387,
+      "level": 388,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
