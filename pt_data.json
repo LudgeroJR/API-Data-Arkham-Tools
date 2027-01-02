@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T01:00:27.351Z",
+  "updated_at": "2027-01-02T01:11:12.434Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 524,
@@ -258,7 +258,7 @@
           "reason": "Died at Level 118 by werehyaena"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "956573284"
     },
     "Tiro Mascado": {
