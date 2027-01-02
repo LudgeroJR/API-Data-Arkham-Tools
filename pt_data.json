@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:56:11.770Z",
+  "updated_at": "2027-01-02T12:06:57.017Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 524,
@@ -33,7 +33,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2110639564"
+      "experience": "2112571909"
     },
     "Flipzera": {
       "level": 467,
@@ -168,7 +168,7 @@
       "experience": "2419992601"
     },
     "Dilma Fullset": {
-      "level": 528,
+      "level": 529,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -227,7 +227,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2437984079"
+      "experience": "2441296586"
     },
     "Lud Ksgero": {
       "level": 389,
@@ -311,7 +311,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "736683379"
+      "experience": "737361705"
     }
   }
 }
