@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T18:44:44.065Z",
+  "updated_at": "2027-01-02T18:55:29.846Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 537,
@@ -97,7 +97,7 @@
         }
       ],
       "isOnline": false,
-      "experience": "2918348274"
+      "experience": "2918369658"
     },
     "Otaldo Ganjo": {
       "level": 538,
@@ -164,7 +164,7 @@
           "reason": "Died at Level 261 by insane siren"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "2567585613"
     },
     "Dilma Fullset": {
@@ -227,7 +227,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2604450608"
+      "experience": "2604465677"
     },
     "Lud Ksgero": {
       "level": 400,
