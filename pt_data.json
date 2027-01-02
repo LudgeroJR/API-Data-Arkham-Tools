@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T10:51:42.617Z",
+  "updated_at": "2027-01-02T11:02:27.374Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 524,
@@ -16,7 +16,7 @@
       "experience": "2371034777"
     },
     "Instancia Eh Vida": {
-      "level": 503,
+      "level": 504,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -33,7 +33,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2103375571"
+      "experience": "2108677749"
     },
     "Flipzera": {
       "level": 467,
@@ -258,7 +258,7 @@
           "reason": "Died at Level 118 by werehyaena"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "956573284"
     },
     "Tiro Mascado": {
