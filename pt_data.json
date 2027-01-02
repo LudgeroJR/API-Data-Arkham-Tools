@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T15:20:26.553Z",
+  "updated_at": "2027-01-02T15:31:11.480Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 531,
@@ -13,7 +13,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2464114068"
+      "experience": "2470688869"
     },
     "Instancia Eh Vida": {
       "level": 504,
@@ -36,7 +36,7 @@
       "experience": "2115596511"
     },
     "Flipzera": {
-      "level": 472,
+      "level": 473,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -65,7 +65,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1717900464"
+      "experience": "1734676916"
     },
     "King Flipz": {
       "level": 556,
@@ -230,7 +230,7 @@
       "experience": "2515918469"
     },
     "Lud Ksgero": {
-      "level": 396,
+      "level": 398,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
@@ -259,7 +259,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1002249969"
+      "experience": "1026253812"
     },
     "Tiro Mascado": {
       "level": 440,
