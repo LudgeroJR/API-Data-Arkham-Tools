@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T10:08:43.133Z",
+  "updated_at": "2027-01-02T10:19:27.989Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 524,
@@ -32,7 +32,7 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "2098268102"
     },
     "Flipzera": {
