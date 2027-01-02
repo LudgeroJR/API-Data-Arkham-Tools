@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T02:47:59.383Z",
+  "updated_at": "2027-01-02T02:58:44.329Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 524,
@@ -36,7 +36,7 @@
       "experience": "2098268102"
     },
     "Flipzera": {
-      "level": 465,
+      "level": 466,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -65,7 +65,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1660406056"
+      "experience": "1661377263"
     },
     "King Flipz": {
       "level": 549,
