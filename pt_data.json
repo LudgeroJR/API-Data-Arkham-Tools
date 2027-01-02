@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:49:56.557Z",
+  "updated_at": "2027-01-02T13:00:41.282Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 524,
@@ -32,8 +32,8 @@
           "reason": "Died at Level 327 by scarlett etzel"
         }
       ],
-      "isOnline": true,
-      "experience": "2115384208"
+      "isOnline": false,
+      "experience": "2115415803"
     },
     "Flipzera": {
       "level": 467,
@@ -64,8 +64,8 @@
           "reason": "Died at Level 326 by werelion"
         }
       ],
-      "isOnline": true,
-      "experience": "1680870704"
+      "isOnline": false,
+      "experience": "1683731309"
     },
     "King Flipz": {
       "level": 549,
@@ -226,8 +226,8 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": true,
-      "experience": "2443154314"
+      "isOnline": false,
+      "experience": "2443410889"
     },
     "Lud Ksgero": {
       "level": 389,
@@ -310,8 +310,8 @@
           "reason": "Died at Level 76 by stonerefiner"
         }
       ],
-      "isOnline": true,
-      "experience": "760926698"
+      "isOnline": false,
+      "experience": "765713716"
     }
   }
 }
