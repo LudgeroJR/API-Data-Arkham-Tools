@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T13:43:42.505Z",
+  "updated_at": "2027-01-02T13:54:27.281Z",
   "characters": {
     "Costelinha Vintek": {
-      "level": 525,
+      "level": 526,
       "vocation": "Elite Knight",
       "deaths": [
         {
@@ -13,7 +13,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2372623988"
+      "experience": "2393603007"
     },
     "Instancia Eh Vida": {
       "level": 504,
@@ -68,7 +68,7 @@
       "experience": "1685430872"
     },
     "King Flipz": {
-      "level": 551,
+      "level": 552,
       "vocation": "Elder Druid",
       "deaths": [
         {
@@ -97,10 +97,10 @@
         }
       ],
       "isOnline": true,
-      "experience": "2744213382"
+      "experience": "2770934849"
     },
     "Otaldo Ganjo": {
-      "level": 529,
+      "level": 530,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -165,10 +165,10 @@
         }
       ],
       "isOnline": true,
-      "experience": "2420832806"
+      "experience": "2441100603"
     },
     "Dilma Fullset": {
-      "level": 530,
+      "level": 531,
       "vocation": "Master Sorcerer",
       "deaths": [
         {
