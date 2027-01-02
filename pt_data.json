@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T18:33:59.145Z",
+  "updated_at": "2027-01-02T18:44:44.065Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 537,
@@ -13,7 +13,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2551826421"
+      "experience": "2558950789"
     },
     "Instancia Eh Vida": {
       "level": 504,
@@ -96,8 +96,8 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": true,
-      "experience": "2910151603"
+      "isOnline": false,
+      "experience": "2918348274"
     },
     "Otaldo Ganjo": {
       "level": 538,
@@ -165,7 +165,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2573239221"
+      "experience": "2567585613"
     },
     "Dilma Fullset": {
       "level": 540,
