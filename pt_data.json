@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:28:26.964Z",
+  "updated_at": "2027-01-02T12:39:11.710Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 524,
@@ -33,7 +33,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2114869633"
+      "experience": "2115328659"
     },
     "Flipzera": {
       "level": 467,
@@ -65,7 +65,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "1676678302"
+      "experience": "1677958619"
     },
     "King Flipz": {
       "level": 549,
@@ -227,7 +227,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2442355354"
+      "experience": "2442795770"
     },
     "Lud Ksgero": {
       "level": 389,
@@ -294,7 +294,7 @@
       "experience": "1409106130"
     },
     "Pescador Thegringo": {
-      "level": 358,
+      "level": 359,
       "vocation": "Exalted Monk",
       "deaths": [
         {
@@ -311,7 +311,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "748636400"
+      "experience": "755614632"
     }
   }
 }
