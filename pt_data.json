@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:34:41.915Z",
+  "updated_at": "2027-01-02T11:45:26.933Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 524,
@@ -226,7 +226,7 @@
           "reason": "Died at Level 136 by elder wyrm"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "2437675682"
     },
     "Lud Ksgero": {
@@ -258,8 +258,8 @@
           "reason": "Died at Level 118 by werehyaena"
         }
       ],
-      "isOnline": true,
-      "experience": "960379307"
+      "isOnline": false,
+      "experience": "968190701"
     },
     "Tiro Mascado": {
       "level": 440,
