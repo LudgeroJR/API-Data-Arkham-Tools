@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:06:57.017Z",
+  "updated_at": "2027-01-02T12:17:42.117Z",
   "characters": {
     "Costelinha Vintek": {
       "level": 524,
@@ -33,7 +33,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2112571909"
+      "experience": "2114098109"
     },
     "Flipzera": {
       "level": 467,
@@ -64,7 +64,7 @@
           "reason": "Died at Level 326 by werelion"
         }
       ],
-      "isOnline": false,
+      "isOnline": true,
       "experience": "1676678302"
     },
     "King Flipz": {
@@ -96,7 +96,7 @@
           "reason": "Died at Level 343 by burster spectre"
         }
       ],
-      "isOnline": true,
+      "isOnline": false,
       "experience": "2740852304"
     },
     "Otaldo Ganjo": {
@@ -227,7 +227,7 @@
         }
       ],
       "isOnline": true,
-      "experience": "2441296586"
+      "experience": "2442355354"
     },
     "Lud Ksgero": {
       "level": 389,
@@ -294,7 +294,7 @@
       "experience": "1409106130"
     },
     "Pescador Thegringo": {
-      "level": 355,
+      "level": 357,
       "vocation": "Exalted Monk",
       "deaths": [
         {
